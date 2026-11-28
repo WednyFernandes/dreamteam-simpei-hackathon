@@ -14,3 +14,4 @@ A cada nova tarefa com IA, acrescentar uma linha acima.
 | 28/11, manhã | A IA montou o wireframe de baixa fidelidade (7 telas) no Claude Design a partir da ideia e das instruções da equipe; os textos são de exemplo |
 | 28/11, manhã | A IA montou o protótipo de alta fidelidade (8 telas no Claude Design, dados de exemplo), rodou uma auditoria de acessibilidade e UX, aplicou as correções e adicionou animações, a partir da ideia e das instruções da equipe |
 | 28/11, manhã | A IA ampliou o protótipo no Claude Design: landing page e telas de site para PC, painéis, componentes, estados, modo escuro e modais (dados de exemplo), a partir da ideia e das instruções da equipe |
+| 28/11, manhã | A IA unificou as telas do protótipo em um único canvas e refez o visual do site (verdes e grafite, balões de conversa, anéis de nível), a partir das instruções da equipe |
