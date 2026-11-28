@@ -25,6 +25,7 @@ ConexãoMineral conecta a mineradora a empresas locais: cadastro da empresa com 
 - **Aprenda:** mini aulas curtas sobre requisitos, processo, qualidade, documentação e preparação.
 - **Prepare-se:** checklist e diagnóstico para identificar o que a empresa já tem e o que precisa adequar.
 - **Conecte-se:** demandas e oportunidades compatíveis com o produto ou serviço do empreendedor, com envio de proposta e disputa.
+- **Proficiência do profissional:** cada profissional da equipe faz uma prova (questionário) da área e anexa o certificado (graduação, curso técnico, crachá ou cartão profissional). Prova aprovada somada ao certificado verificado por parceiro gera o selo de proficiência, que alimenta o nível da empresa. A prova não substitui certificados exigidos por norma.
 - O nível de habilitação (1 a 4) resulta do que a empresa conclui em Aprenda e Prepare-se e libera as demandas de Conecte-se.
 
 ## Positioning
