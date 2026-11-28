@@ -47,3 +47,9 @@ Base: https://deolhonofogo.estudiocrivy.com.br
 5. Transição energética e minerais críticos.
 6. Tecnologia e gestão.
 7. Educação e comunicação.
+
+### Regras do tema (material da equipe)
+- Tema livre, desde que o problema se relacione à mineração: a atividade, sua cadeia de valor, os territórios e comunidades, ou a relação com o meio ambiente.
+- Registrar o tema na Ficha de Registro da Equipe (Anexo A) até as 10h. Equipes podem escolher temas parecidos, mas as soluções devem ser independentes.
+- Eixos 5 a 7: Transição energética e minerais críticos (aproveitar minerais estratégicos de forma responsável e com valor agregado) · Tecnologia e gestão (dados, automação e gestão para operação mais eficiente, segura e sustentável) · Educação e comunicação (explicar a mineração com honestidade e acessibilidade; formar profissionais).
+- Bom tema: problema real, delimitado o bastante para um dia, e que permita todos os perfis da equipe contribuírem.
