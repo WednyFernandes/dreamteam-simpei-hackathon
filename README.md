@@ -19,3 +19,31 @@ Base: https://deolhonofogo.estudiocrivy.com.br
 - Páginas: Início (`/`, hero + seções de explicação), página da solução principal (`/globo`, a demo interativa), Método (`/metodo`), Referências (`/referencias`), Time (`/time`), Pitch (`/pitch`, vídeo curto + roteiro).
 - Tecnologia: Next.js (export estático) nas páginas de texto, `lang="pt-BR"`, fonte Figtree, i18n próprio em `/i18n/i18n.js`; a demo principal é uma página HTML própria com bibliotecas via CDN.
 - Home em seções curtas com títulos em forma de pergunta/afirmação, um CTA fixo para a demo e uma interação de 1 clique no hero.
+
+## Briefing oficial (slides de 28/11/2026)
+
+### Cronograma do dia
+| Hora | Etapa |
+|---|---|
+| 8h | Credenciamento |
+| 9h | Briefing e início do trabalho |
+| 10h | Tema registrado e primeira rodada de mentoria |
+| 12h | Almoço em revezamento |
+| 13h30 | Última rodada de mentoria |
+| 14h45 | Entrega final e sorteio da ordem (prazo RÍGIDO) |
+| 15h20 | Pitches no auditório |
+| 17h | Premiação e encerramento |
+
+### Pitch
+- 5 min para apresentar (cortado ao fim dos 5 min) + 3 min de perguntas da banca.
+- 2 ou mais integrantes falando.
+- Roteiro sugerido: 1 Problema (quem é afetado, por que importa) · 2 Solução (o que propomos, como funciona) · 3 Protótipo (como seria na prática) · 4 Viabilidade e impacto (o que é preciso, quem paga, qual o impacto) · 5 Equipe e próximos passos.
+
+### Tema: mineração, com sete eixos
+1. Mineração e comunidade: comunicação, transparência e confiança entre mineradoras e cidades vizinhas; envolver a população nas decisões.
+2. Meio ambiente e água: reduzir impactos, reaproveitar rejeitos, economizar água, recuperar áreas degradadas.
+3. Segurança e pessoas: trabalho mais seguro, saudável e atrativo; ampliar a presença de mulheres e jovens no setor.
+4. Economia pós-mina: diversificar a economia da cidade mineradora antes do fim da mina (turismo, cultura, empreendedorismo local).
+5. Transição energética e minerais críticos.
+6. Tecnologia e gestão.
+7. Educação e comunicação.
