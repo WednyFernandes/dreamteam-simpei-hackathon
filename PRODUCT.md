@@ -38,7 +38,7 @@ II Hackathon SIMPEI (28/11/2026, Mariana-MG). Entregas até 14h45: canvas da sol
 
 ## Brand Commitments
 
-Nome: ConexãoMineral. Tom institucional e sério. Cores: grafite `#1F2328`, laranja ferro `#B8450F`, verde `#2E7D4F`, fundo claro `#F5F3EF`. Símbolo: cristal facetado com dois pontos ligados por uma linha. Gamificação sóbria (níveis, selos, progresso), sem mascote.
+Nome: ConexãoMineral. Tom institucional e sério. Cores: somente grafite `#1F2328` e verde `#2E7D4F` (verde escuro `#1E6A3E`), com neutros esverdeados claros (`#F3F5F4`). Sem laranja. Estados de aviso e erro por texto, ícone e contorno, não por outra cor. Símbolo: cristal facetado com dois pontos ligados por uma linha. Gamificação sóbria (níveis, selos, progresso), sem mascote.
 
 ## Evidence on Hand
 
