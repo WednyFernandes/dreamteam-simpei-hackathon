@@ -53,3 +53,13 @@ Base: https://deolhonofogo.estudiocrivy.com.br
 - Registrar o tema na Ficha de Registro da Equipe (Anexo A) até as 10h. Equipes podem escolher temas parecidos, mas as soluções devem ser independentes.
 - Eixos 5 a 7: Transição energética e minerais críticos (aproveitar minerais estratégicos de forma responsável e com valor agregado) · Tecnologia e gestão (dados, automação e gestão para operação mais eficiente, segura e sustentável) · Educação e comunicação (explicar a mineração com honestidade e acessibilidade; formar profissionais).
 - Bom tema: problema real, delimitado o bastante para um dia, e que permita todos os perfis da equipe contribuírem.
+
+## Regulamento e entregas (material da equipe)
+
+- Entregas até 14h45: (1) Canvas da Solução (Anexo B), em papel fotografado ou digital; (2) protótipo de baixa fidelidade (telas de app, fluxograma, maquete, cartaz, roteiro de serviço, simulação de campanha, modelo de negócio); (3) slides do pitch, máx. 5, em PDF.
+- Nome do arquivo: Equipe_XX_NomeDaSolucao.pdf (ex.: Equipe_03_RejeitoVivo.pdf).
+- Atraso de até 10 min: desconto de 10% na nota. Depois disso a equipe não apresenta.
+- Art. 6º: solução desenvolvida durante o evento; permitido conhecimento prévio, dados públicos e ferramentas digitais, inclusive IA, desde que a ideia e o desenvolvimento sejam da equipe e as fontes sejam informadas.
+- Critérios: entendimento do problema 20% · criatividade e inovação 20% · viabilidade 20% · impacto 20% · integração multidisciplinar 10% · clareza do pitch 10%. Desempate: maior nota em Viabilidade, depois Impacto.
+- 10 equipes de ~4 pessoas (podem seguir com 3); sem troca de integrantes. Pitch com pelo menos 2 pessoas falando. Premiadas as 3 maiores notas.
+- Mentoria: sessões de até 20 min; manhã (10h-12h) pelo menos 2 mentores, tarde (13h30-14h45) pelo menos 1. O mentor faz perguntas e aponta riscos de viabilidade, não entrega a solução.
