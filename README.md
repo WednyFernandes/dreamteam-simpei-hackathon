@@ -63,3 +63,12 @@ Base: https://deolhonofogo.estudiocrivy.com.br
 - Critérios: entendimento do problema 20% · criatividade e inovação 20% · viabilidade 20% · impacto 20% · integração multidisciplinar 10% · clareza do pitch 10%. Desempate: maior nota em Viabilidade, depois Impacto.
 - 10 equipes de ~4 pessoas (podem seguir com 3); sem troca de integrantes. Pitch com pelo menos 2 pessoas falando. Premiadas as 3 maiores notas.
 - Mentoria: sessões de até 20 min; manhã (10h-12h) pelo menos 2 mentores, tarde (13h30-14h45) pelo menos 1. O mentor faz perguntas e aponta riscos de viabilidade, não entrega a solução.
+
+## Solução escolhida: ConexãoMineral
+
+Plataforma que conecta mineradora e prestadores locais, com foco em serviços ambientais e de segurança.
+- Cadastro de prestadores com formações e certificações anexadas.
+- Trilha de capacitação: o gestor da mineradora define profissões e habilidades; a plataforma integra cursos e quizzes de pré-qualificação. Certificados externos verificados dão o selo de apto.
+- Disputa de propostas: a mineradora publica o serviço e prestadores aptos enviam propostas (preço e prazo); nota combinada com capacitação e histórico.
+- Próximos passos: transparência da operação (ar, barragem, alertas) e demais módulos.
+- Arquivo de entrega: Equipe_XX_ConexaoMineral.pdf

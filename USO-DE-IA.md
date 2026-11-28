@@ -10,3 +10,4 @@ Regra do hackathon: o uso de IA é limitado e precisa ser sinalizado. Este arqui
 Regra (Regulamento, Art. 6º): as soluções devem ser desenvolvidas durante o evento. É permitido o uso de conhecimentos prévios, dados públicos e ferramentas digitais, incluindo inteligência artificial, desde que a ideia e o desenvolvimento sejam da equipe e que as fontes utilizadas sejam informadas. Informar na apresentação e no canvas quais ferramentas de IA foram usadas e para quê.
 
 A cada nova tarefa com IA, acrescentar uma linha acima.
+| 28/11, manhã | A ideia da ConexãoMineral foi definida pela equipe (a IA ajudou a questionar riscos, organizar o resumo e redigir rascunhos da ficha de registro) |
