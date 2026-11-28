@@ -72,3 +72,10 @@ Plataforma que conecta mineradora e prestadores locais, com foco em serviços am
 - Disputa de propostas: a mineradora publica o serviço e prestadores aptos enviam propostas (preço e prazo); nota combinada com capacitação e histórico.
 - Próximos passos: transparência da operação (ar, barragem, alertas) e demais módulos.
 - Arquivo de entrega: Equipe_XX_ConexaoMineral.pdf
+
+## Fontes (Art. 6º do regulamento: informar as fontes)
+
+- Diário de Ouro Preto, 02/10/2026, "Cedro e Samarco podem trazer até 10 mil novos trabalhadores para Mariana": https://www.diariodeouropreto.com.br/cedro-e-samarco-podem-trazer-ate-10-mil-novos-trabalhadores-para-mariana-com-retomada-e-expansao-das-atividades-de-mineracao/ (Samarco: retomada plena até 2028, 9 mil trabalhadores até 2031, R$ 13,8 bi; Cedro: +1 mil trabalhadores, R$ 3,5 bi; 10 mil = +15,5% da população e +42% dos 23,6 mil empregos formais de Mariana; empresas alegam prioridade a mão de obra e fornecedores locais; vereadores preocupados, Requerimento nº 136/2026.)
+- Relatórios Ramboll/MPF (2019 e 2020) sobre o programa de fornecedores da Fundação Renova: https://www.mpf.mp.br/atuacao/grandes-casos/caso-samarco/documentos/relatorios-ramboll/pg20_v03_08nov2019_web.pdf e https://www.mpf.mp.br/grandes-casos/caso-samarco/documentos/relatorios-ramboll/folders-2020/pg020_v10_19-10-2020.pdf/@@download/file/PG020_v10_19-10-2020.pdf
+- Programa Força Local (Samarco), catálogo e rodadas de negócios: https://diariodocomercio.com.br/negocios/forca-local-apresenta-balanco-dos-dois-anos-de-atuacao-em-minas-gerais-e-no-espirito-santo/
+- Dores das mineradoras na contratação de prestadores (documentação, mão de obra técnica, maturidade do fornecedor local, custo de trazer gente de fora, pressão por eficiência): levantamento genérico feito com IA, NÃO verificado em fonte. Tratar como hipótese a validar com mentores.
