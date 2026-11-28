@@ -1,0 +1,56 @@
+# Product
+
+<!-- impeccable:product-schema 1 -->
+
+## Platform
+
+web
+
+## Stack
+
+Claude Design (canvas de artboards `.dc.html`), por decisão do usuário. Sem build e sem deploy próprio por enquanto.
+
+## Users
+
+- Empresa prestadora local de uma cidade mineradora (dona de empresa pequena ou média, pouca familiaridade digital), que quer ser habilitada para atender a mineradora.
+- Gestor de contratações da mineradora, que publica serviços, define a trilha de capacitação exigida e contrata.
+- Banca do II Hackathon SIMPEI (avaliação em 5 minutos de pitch e 3 de perguntas).
+
+## Product Purpose
+
+ConexãoMineral conecta a mineradora a empresas locais: cadastro da empresa com CNPJ, documentos e nota fiscal; curso de especialização definido pela mineradora, que leva a empresa a níveis de habilitação (1 Cadastrada, 2 Qualificada, 3 Habilitada, 4 Preferencial); e disputa de propostas por preço e prazo entre empresas aptas, com nota combinada (preço 40%, prazo 30%, habilitação e histórico 30%). Sucesso: mais contratos locais com menos risco para a mineradora.
+
+## Positioning
+
+Plataforma permanente do aprendizado ao contrato, focada em prestadores locais pequenos. O Força Local da Samarco funciona por edições de catálogo, convites por e-mail e rodadas de negócios.
+
+## Operating Context
+
+II Hackathon SIMPEI (28/11/2026, Mariana-MG). Entregas até 14h45: canvas da solução, protótipo de baixa fidelidade e 5 slides em PDF. Uso de IA permitido, desde que a ideia e o desenvolvimento sejam da equipe e as fontes sejam informadas. Piloto pensado para uma mineradora, Mariana e uma categoria de serviço: recuperação de áreas degradadas.
+
+## Capabilities and Constraints
+
+- Todos os dados do protótipo são de exemplo e devem estar marcados como tal.
+- Quiz da plataforma é pré-qualificação; o selo de nível vem de certificados verificados por parceiro de capacitação (Sebrae, SENAI ou UFOP, a confirmar).
+- Disputa com critérios públicos e iguais para todas as empresas.
+- Dores da mineradora e economia de contratação são hipóteses a validar, sem números.
+- Não citar mineradora real como cliente.
+
+## Brand Commitments
+
+Nome: ConexãoMineral. Tom institucional e sério. Cores: grafite `#1F2328`, laranja ferro `#B8450F`, verde `#2E7D4F`, fundo claro `#F5F3EF`. Símbolo: cristal facetado com dois pontos ligados por uma linha. Gamificação sóbria (níveis, selos, progresso), sem mascote.
+
+## Evidence on Hand
+
+Matéria do Diário de Ouro Preto (02/10/2026) sobre a chegada de até 10 mil trabalhadores a Mariana; relatórios Ramboll/MPF sobre o programa de fornecedores da Fundação Renova. Não há validação com mineradora nem números de economia.
+
+## Product Principles
+
+1. Do cadastro ao contrato em um fluxo só.
+2. Confiança antes de espetáculo: critérios públicos, selos verificáveis.
+3. Gamificação serve à habilitação, não ao entretenimento.
+4. Funcionar para quem tem pouca familiaridade digital: rótulos claros, alvos grandes.
+
+## Accessibility & Inclusion
+
+Contraste de texto de pelo menos 4,5 para 1, alvos de toque de 48 px, estado nunca só por cor, rótulos sempre visíveis.
