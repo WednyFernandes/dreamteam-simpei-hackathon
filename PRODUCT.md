@@ -14,6 +14,7 @@ Claude Design (canvas de artboards `.dc.html`), por decisão do usuário. Sem bu
 
 - Empresa prestadora local de uma cidade mineradora (dona de empresa pequena ou média, pouca familiaridade digital), que quer ser habilitada para atender a mineradora.
 - Gestor de contratações da mineradora, que publica serviços, define a trilha de capacitação exigida e contrata.
+- Comerciantes locais de Mariana (alimentação, hospedagem, transporte, fornecimento), que também precisam de caminho para atender a demanda da mineradora. Ainda não são o foco do protótipo, que usa recuperação de áreas como categoria de piloto.
 - Banca do II Hackathon SIMPEI (avaliação em 5 minutos de pitch e 3 de perguntas).
 
 ## Product Purpose
@@ -51,7 +52,7 @@ Nome: ConexãoMineral. Tom institucional e sério. Cores: somente grafite `#1F23
 
 ## Evidence on Hand
 
-Matéria do Diário de Ouro Preto (02/10/2026) sobre a chegada de até 10 mil trabalhadores a Mariana; relatórios Ramboll/MPF sobre o programa de fornecedores da Fundação Renova. Não há validação com mineradora nem números de economia.
+Matéria do Mais Minas (27/10/2026): possível chegada de 5 mil a 15 mil trabalhadores a Mariana, estimativa não confirmada oficialmente; vereador pede reunião com seis mineradoras (o número do requerimento difere entre as fontes, não citar). Matéria do Diário de Ouro Preto (02/10/2026) sobre a chegada de até 10 mil trabalhadores a Mariana; relatórios Ramboll/MPF sobre o programa de fornecedores da Fundação Renova. Não há validação com mineradora nem números de economia.
 
 ## Product Principles
 
