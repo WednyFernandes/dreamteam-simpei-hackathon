@@ -2,15 +2,17 @@
 
 Arco de história: pergunta, notícia, leitura da causa, solução, prova, futuro, volta à pergunta. Qualquer personagem usada no pitch é fictícia, e o pitch diz isso.
 
-## Slide 1 · Problema e virada para a solução (1 min)
+## Slide 1 · Problema (1 min)
+Responde às perguntas do roteiro oficial: qual é o problema, quem é afetado e por que importa.
 Olhar para a banca e perguntar, sem ler o slide: "Quem vai atender quem chega a Mariana: a empresa de fora ou a empresa daqui?" Pausa de dois segundos.
-Primeiro cartão, a notícia: "Segundo o Mais Minas, de 5 mil a 15 mil trabalhadores podem chegar a Mariana. Um vereador pediu reunião com seis mineradoras por causa da pressão em saúde, educação e aluguel. A própria notícia avisa que a estimativa ainda não foi confirmada."
-Segundo cartão, é a leitura da equipe, não da notícia: "A notícia fala do efeito. A nossa leitura da causa: quando a empresa e o comerciante daqui não estão preparados para atender a mineradora, a demanda vem de fora. Falta incluir a força de trabalho local e, principalmente, o comércio local."
-Terceiro cartão, a virada: "A ConexãoMineral prepara quem é daqui e conecta ao contrato: Aprenda, Prepare-se e Conecte-se."
+Por que importa: "Segundo o Mais Minas, de 5 mil a 15 mil trabalhadores podem chegar a Mariana. Um vereador pediu reunião com seis mineradoras por causa da pressão em saúde, educação e aluguel. A própria notícia avisa que a estimativa ainda não foi confirmada."
+O problema, e é a leitura da equipe, não da notícia: "A notícia fala do efeito. A nossa leitura é que, quando a empresa e o comerciante daqui não estão preparados para atender a mineradora, a demanda vem de fora. Falta incluir a força de trabalho local e, principalmente, o comércio local."
+Quem é afetado: "Empresas e comerciantes locais, a cidade e a própria mineradora."
+Ponte, sem revelar a solução: "Como preparar quem é daqui? É o que o próximo slide mostra."
 Cuidado: dizer "nossa leitura", nunca "a notícia diz que a causa é". Se perguntarem de números: o Diário de Ouro Preto fala em até 10 mil, pelos planos da Samarco e da Cedro; o Mais Minas, em 5 a 15 mil, sem confirmação oficial.
 
 ## Slide 2 · Solução (1 min)
-"A ConexãoMineral é uma plataforma permanente que leva a empresa do aprendizado ao contrato. Aprenda: mini aulas curtas sobre requisitos, processo, qualidade e documentação. Prepare-se: diagnóstico e checklist do que a empresa já tem e do que precisa adequar. A equipe faz uma prova de proficiência e anexa o certificado. Conecte-se: demandas compatíveis com o serviço da empresa. O nível, de 1 a 4, nasce do que ela conclui nas duas primeiras áreas e libera o que aparece na terceira."
+Ponte: "Como preparar quem é daqui? Com a ConexãoMineral." Depois: "A ConexãoMineral é uma plataforma permanente que leva a empresa do aprendizado ao contrato. Aprenda: mini aulas curtas sobre requisitos, processo, qualidade e documentação. Prepare-se: diagnóstico e checklist do que a empresa já tem e do que precisa adequar. A equipe faz uma prova de proficiência e anexa o certificado. Conecte-se: demandas compatíveis com o serviço da empresa. O nível, de 1 a 4, nasce do que ela conclui nas duas primeiras áreas e libera o que aparece na terceira."
 
 ## Slide 3 · Protótipo (1 min 15 s)
 "Vejam a jornada de uma empresa de Mariana, de uma personagem fictícia. Um: cadastra a empresa, e o CNPJ é conferido. Dois: aprende em mini aulas. Três: a equipe faz a prova e anexa o certificado. Quatro: sobe de nível. Cinco: disputa o contrato com preço e prazo, com critérios públicos. São 10 telas de app, 10 de site e 7 modais, tudo no QR para a banca testar."
