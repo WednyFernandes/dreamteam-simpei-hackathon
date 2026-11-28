@@ -20,3 +20,4 @@ A cada nova tarefa com IA, acrescentar uma linha acima.
 | 28/11, manhã | A IA incorporou a sugestão do mentor de usar a prova como proficiência interna dos contratados: tela da mineradora e modal de aplicar prova, a partir da ideia da equipe |
 | 28/11, tarde | A IA montou o modelo da apresentação de 5 slides no Claude Design e escreveu o roteiro, a partir da ideia e das decisões da equipe |
 | 28/11, tarde | A IA reescreveu o primeiro slide com a notícia do Mais Minas, a leitura da causa e a virada para a solução, conforme a estrutura definida pela equipe |
+| 28/11, tarde | A IA aplicou gradientes e detalhes de interface ao protótipo de alta fidelidade e aos slides, e removeu o wireframe antigo a pedido da equipe |
