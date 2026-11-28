@@ -1,5 +1,7 @@
 # Roteiro do pitch (5 minutos, 5 slides)
 
+Os slides têm pouco texto e letras grandes para quem está no fundo do auditório. O roteiro completo está nas notas do orador de cada slide.
+
 Arco de história: pergunta, notícia, leitura da causa, solução, prova, futuro, volta à pergunta. Qualquer personagem usada no pitch é fictícia, e o pitch diz isso.
 
 ## Slide 1 · Problema (1 min)
