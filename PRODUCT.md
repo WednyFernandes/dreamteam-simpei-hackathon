@@ -20,6 +20,13 @@ Claude Design (canvas de artboards `.dc.html`), por decisão do usuário. Sem bu
 
 ConexãoMineral conecta a mineradora a empresas locais: cadastro da empresa com CNPJ, documentos e nota fiscal; curso de especialização definido pela mineradora, que leva a empresa a níveis de habilitação (1 Cadastrada, 2 Qualificada, 3 Habilitada, 4 Preferencial); e disputa de propostas por preço e prazo entre empresas aptas, com nota combinada (preço 40%, prazo 30%, habilitação e histórico 30%). Sucesso: mais contratos locais com menos risco para a mineradora.
 
+## Estrutura da plataforma: três áreas
+
+- **Aprenda:** mini aulas curtas sobre requisitos, processo, qualidade, documentação e preparação.
+- **Prepare-se:** checklist e diagnóstico para identificar o que a empresa já tem e o que precisa adequar.
+- **Conecte-se:** demandas e oportunidades compatíveis com o produto ou serviço do empreendedor, com envio de proposta e disputa.
+- O nível de habilitação (1 a 4) resulta do que a empresa conclui em Aprenda e Prepare-se e libera as demandas de Conecte-se.
+
 ## Positioning
 
 Plataforma permanente do aprendizado ao contrato, focada em prestadores locais pequenos. O Força Local da Samarco funciona por edições de catálogo, convites por e-mail e rodadas de negócios.

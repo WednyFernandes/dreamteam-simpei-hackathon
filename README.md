@@ -79,3 +79,9 @@ Plataforma que conecta mineradora e prestadores locais, com foco em serviços am
 - Relatórios Ramboll/MPF (2019 e 2020) sobre o programa de fornecedores da Fundação Renova: https://www.mpf.mp.br/atuacao/grandes-casos/caso-samarco/documentos/relatorios-ramboll/pg20_v03_08nov2019_web.pdf e https://www.mpf.mp.br/grandes-casos/caso-samarco/documentos/relatorios-ramboll/folders-2020/pg020_v10_19-10-2020.pdf/@@download/file/PG020_v10_19-10-2020.pdf
 - Programa Força Local (Samarco), catálogo e rodadas de negócios: https://diariodocomercio.com.br/negocios/forca-local-apresenta-balanco-dos-dois-anos-de-atuacao-em-minas-gerais-e-no-espirito-santo/
 - Dores das mineradoras na contratação de prestadores (documentação, mão de obra técnica, maturidade do fornecedor local, custo de trazer gente de fora, pressão por eficiência): levantamento genérico feito com IA, NÃO verificado em fonte. Tratar como hipótese a validar com mentores.
+
+## Estrutura da plataforma: três áreas
+
+- Aprenda: mini aulas curtas sobre requisitos, processo, qualidade, documentação e preparação.
+- Prepare-se: checklist e diagnóstico do que a empresa possui e do que precisa adequar.
+- Conecte-se: visualização das demandas e oportunidades compatíveis com o produto ou serviço do empreendedor.
