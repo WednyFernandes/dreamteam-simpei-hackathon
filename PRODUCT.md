@@ -53,7 +53,7 @@ Nome: ConexãoMineral. Tom institucional e sério. Cores: somente grafite `#1F23
 
 ## Evidence on Hand
 
-Matéria do Mais Minas (27/10/2026): possível chegada de 5 mil a 15 mil trabalhadores a Mariana, estimativa não confirmada oficialmente; vereador pede reunião com seis mineradoras (o número do requerimento difere entre as fontes, não citar). Matéria do Diário de Ouro Preto (02/10/2026) sobre a chegada de até 10 mil trabalhadores a Mariana; relatórios Ramboll/MPF sobre o programa de fornecedores da Fundação Renova. Não há validação com mineradora nem números de economia.
+Matéria do Mais Minas (27/10/2026): possível chegada de 5 mil a 15 mil trabalhadores a Mariana, estimativa não confirmada oficialmente; vereador pede reunião com seis mineradoras (o número do requerimento difere entre as fontes, não citar). Matéria do Diário de Ouro Preto (02/10/2026): 10 mil novos trabalhadores seriam +15,5% da população de Mariana e +42% sobre 23,6 mil empregos formais (RAIS), segundo a matéria sobre a chegada de até 10 mil trabalhadores a Mariana; relatórios Ramboll/MPF sobre o programa de fornecedores da Fundação Renova. Não há validação com mineradora nem números de economia.
 
 ## Product Principles
 

@@ -24,3 +24,4 @@ A cada nova tarefa com IA, acrescentar uma linha acima.
 | 28/11, tarde | A IA trocou os dados de exemplo por demandas típicas de Mariana e região (vagas, serviços e compras), a pedido da equipe, mantendo tudo marcado como exemplo |
 | 28/11, tarde | A IA reduziu o texto dos slides e aumentou as letras e as telas, a pedido da equipe, mantendo o roteiro nas notas do orador |
 | 28/11, tarde | A IA reescreveu o slide 1 conforme a definição da equipe do problema (falta de oportunidade e transparência, demanda atendida de fora, ciclo do dinheiro local) |
+| 28/11, tarde | A IA refez o slide 4 com números da matéria do Diário de Ouro Preto (15,5% da população, 42% dos empregos formais) e o caminho reverso, conforme a ideia da equipe |
