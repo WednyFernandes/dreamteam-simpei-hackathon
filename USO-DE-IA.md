@@ -17,3 +17,4 @@ A cada nova tarefa com IA, acrescentar uma linha acima.
 | 28/11, manhã | A IA unificou as telas do protótipo em um único canvas e refez o visual do site (verdes e grafite, balões de conversa, anéis de nível), a partir das instruções da equipe |
 | 28/11, manhã | A IA incorporou as três áreas definidas pela equipe (Aprenda, Prepare-se e Conecte-se) nas telas do protótipo: novas telas de site e de app, navegação e landing |
 | 28/11, manhã | A IA desenhou as telas da prova de proficiência e do anexo de certificado do profissional (site, app e modais), a partir da ideia da equipe |
+| 28/11, manhã | A IA incorporou a sugestão do mentor de usar a prova como proficiência interna dos contratados: tela da mineradora e modal de aplicar prova, a partir da ideia da equipe |
